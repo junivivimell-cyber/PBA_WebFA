@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Despicable Me 4 - World Greatest Family Film</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('images/background1.jpg') no-repeat center center;
+            background-size: cover;
+            padding: 100px 0;
+            text-align: center;
+        }
+        .movie-poster {
+            border: 5px solid #fff;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+            max-width: 300px;
+        }
+        .section-title {
+            border-bottom: 2px solid #dc3545;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+        .cast-member {
+            margin-bottom: 20px;
+            transition: transform 0.3s;
+        }
+        .cast-member:hover {
+            transform: scale(1.05);
+        }
+        .character-image {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 3px solid #dc3545;
+            margin: 0 auto 15px;
+            display: block;
+        }
+        .showtime-card {
+            background-color: #1a1a1a;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-left: 4px solid #dc3545;
+        }
+        footer {
+            background-color: #1a1a1a;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        .nav-link {
+            color: rgba(255,255,255,0.8);
+        }
+        .nav-link:hover {
+            color: #dc3545;
+        }
+        .trailer-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+        .info-badge {
+            background-color: #dc3545;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            margin-right: 10px;
+        }
+        .troubleshoot-section {
+            background-color: #1e1e1e;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        .carousel-item img {
+            max-height: 350px;
+            object-fit: cover;
+        }
+        .carousel {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        /* Consent Box Styling */
+        .consent-box {
+            background-color: #1a1a1a;
+            border: 1px solid #dc3545;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .consent-checkbox {
+            margin-right: 10px;
+        }
+        .consent-label {
+            color: #f8f9fa;
+            font-size: 0.9rem;
+        }
+        .consent-warning {
+            color: #dc3545;
+            font-size: 0.85rem;
+            margin-top: 5px;
+            display: none;
+        }
+        .form-check-input:checked {
+            background-color: #dc3545;
+            border-color: #dc3545;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <h2 class="text-danger">Despicable Me 4</h2>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#overview">Synopsis</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="charactersDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Characters
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="charactersDropdown">
+                            <li><a class="dropdown-item" href="#cast">Main Characters</a></li>
+                            <li><a class="dropdown-item" href="#side-characters">Side Characters</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#showtimes">Cinema Time</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#trailer">Trailer</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4">
+                    <img src="Images/Poster1.jpg" alt="Despicable Me Official Poster" class="img-fluid movie-poster">
+                </div>
+                <div class="col-md-8">
+                    <h1 class="display-3 fw-bold text-danger">Despicable Me 4</h1>
+                    <p class="lead">2024 · Action · 1h 34m</p>
+                    <div class="rating mb-3">
+                        <span class="badge bg-warning text-dark p-2">IMDb 6.2/10</span>
+                    </div>
+                    <p class="tagline">"We steal hearts. And maybe the moon."</p>
+                    <a href="#trailer" class="btn btn-danger btn-lg me-2">Watch Official Trailer</a>
+                    <a href="#showtimes" class="btn btn-outline-light btn-lg">Book Ticket</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container my-5">
+
+    <section id="overview" class="py-5 px-3" style="background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%); color: white; border-radius: 10px;">
+        <h2 class="text-center mb-4" style="color: red; font-weight: bold;">SHORT HISTORY ABOUT MOVIE MAKING</h2>
+
+        <p class="lead text-light" style="max-width: 900px; margin: 0 auto;">
+            In the first Despicable Me movie in seven years, Gru, the world's favorite supervillain-turned-Anti-Villain League-agent, returns for an exciting, bold new era of Minions mayhem in Illumination's Despicable Me 4.</p>
+
+        <p class="lead text-light" style="max-width: 900px; margin: 0 auto;">
+        Following the 2022 summer blockbuster phenomenon of Illumination's Minions: The Rise of Gru, which earned almost $1 billion worldwide, the biggest global animated franchise in history now begins a new chapter as Gru (Oscar® nominee Steve Carrell) and Lucy (Oscar® nominee Kristen Wiig) and their girls —Margo (Miranda Cosgrove), Edith (Dana Gaier) and Agnes (Madison Polan)—welcome a new member to the Gru family, Gru Jr., who is intent on tormenting his dad. Gru faces a new nemesis in Maxime Le Mal (Emmy winner Will Ferrell) and his femme fatale girlfriend Valentina (Emmy nominee Sofia Vergara), and the family is forced to go on the run. The film features fresh new characters voiced by Joey King (Bullet Train), Emmy winner Stephen Colbert (The Late Show with Stephen Colbert) and Chloe Fineman (Saturday Night Live). Pierre Coffin returns as the iconic voice of the Minions and Oscar® nominee Steve Coogan returns as Silas Ramsbottom.</p>
+
+        <p class="lead text-light" style="max-width: 900px; margin: 0 auto;">
+        Packed with non-stop action and filled with Illumination's signature subversive humor, Despicable Me 4 is directed by a co-creator of the Minions, Oscar® nominee Chris Renaud (Despicable Me, The Secret Life of Pets), and is produced by Illumination's visionary founder and CEO Chris Meledandri and by Brett Hoffman (executive producer, The Super Mario Bros. Movie and Minions: The Rise of Gru). The film is co-directed by Patrick Delage (animation director Sing 2 and The Secret Life of Pets 2), and the screenplay is by the Emmy winning creator of White Lotus, Mike White, and the veteran writer of every Despicable Me film, Ken Daurio.</p>
+
+        <div class="row text-center mt-5">
+            <div class="col-md-4 mb-4">
+                <h5 class="text-warning fw-bold">On Cinemas</h5>
+                <p class="text-light">JULY 3</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5 class="text-warning fw-bold">Director</h5>
+                <p class="text-light">Chris Renaud · Pierre Coffin</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5 class="text-warning fw-bold">Writers</h5>
+                <p class="text-light">Mike White · Ken Daurio</p>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+    <section id="cast" class="py-5" style="background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%); color: white;">
+    <div class="container text-center">
+        <h2 class="section-title mb-5" style="color: red; font-weight: bold;">MAIN CHARACTERS</h2>
+        <div class="row justify-content-center">
+
+            <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
+                <img src="Images/GRU.jpg" alt="Gru" class="img-fluid mb-3">
+                <h5 style="color: white; font-weight: bold;">FELONIUS GRU</h5>
+                <p>He is a former supervillain turned AVL agent alongside his wife Lucy Wilde. He has three adoptive daughters Margo, Edith, and Agnes, and a biological son, Felonious Gru Jr.Gru is also the leader, boss, and father-figure of the Minions, is partners with Dr. Nefario.</p>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
+                <img src="Images/Lucy.jpg" alt="Lucy Wilde" class="img-fluid mb-3">
+                <h5 style="color: white; font-weight: bold;">LUCY WILDE</h5>
+                <p>She was a goofy agent of the Anti-Villain League. She is the love interest, later wife of Felonius Gru and adoptive mother to her daughters, Margo, Edith, and Agnes.</p>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
+                <img src="Images/Margo.jpg" alt="Margo" class="img-fluid mb-3">
+                <h5 style="color: white; font-weight: bold;">MARGO</h5>
+                <p>The eldest daughter of Felonius Gru and Lucy Wilde. Before she was adopted, and much like her younger sisters, Edith and Agnes, she was an orphan horribly treated by Miss Hattie.</p>
+            </div>
+            
+            <div class="col-12"><div class="row justify-content-center">
+
+                <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
+                    <img src="Images/Edith.jpg" alt="Edith" class="img-fluid mb-3">
+                    <h5 style="color: white; font-weight: bold;">EDITH</h5>
+                    <p>The middle child of Felonius Gru and Lucy Wilde. She has an older sister, Margo, and a younger sister, Agnes.</p>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
+                    <img src="Images/Agnes.jpg" alt="Agnes" class="img-fluid mb-3">
+                    <h5 style="color: white; font-weight: bold;">AGNES</h5>
+                    <p>The youngest child of the three sisters. </p>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
+                    <img src="Images/minion1.jpg" alt="Minions" class="img-fluid mb-3">
+                    <h5 style="color: white; font-weight: bold;">THE MINIONS</h5>
+                    <p>Gru's bumbling, mischievous henchmen.</p>
+                </div>
+    </div>
+</section>
+
+<section id="side-characters" class="py-5" style="background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%); color: white;">
+    <div class="container text-center">
+        <h2 class="section-title mb-5" style="color: red; font-weight: bold;">SIDE CHARACTERS</h2>
+        <div class="row justify-content-center">
+
+            <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
+                <img src="Images/Dr.Nefario.jpg" alt="Dr. Nefario" class="img-fluid mb-3">
+                <h5 style="color: white; font-weight: bold;">DR. NEFARIO</h5>
+                <p>Gru's trusted and scatterbrained "mad" scientist.</p>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
+                <img src="Images/Vector.jpg" alt="Vector" class="img-fluid mb-3">
+                <h5 style="color: white; font-weight: bold;">VECTOR</h5>
+                <p>A young stud villain, armed with family money he seeks to unseat Gru as the greatest villain.</p>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
+                <img src="Images/Maxime Le Mal.jpg" alt="Lucy Wilde" class="img-fluid mb-3">
+                <h5 style="color: white; font-weight: bold;">MAXIME LE MAL</h5>
+                <p>A young stud villain, armed with family money he seeks to unseat Gru as the greatest villain.</p>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
+                <img src="Images/POPPY PRESCOTT.jpg" alt="POPPY PRESCOTT" class="img-fluid mb-3">
+                <h5 style="color: white; font-weight: bold;">POPPY PRESCOTT</h5>
+                <p>She becomes the new neighbor to Gru and his family upon their relocation to the AVL safe house.</p>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
+                <img src="Images/The_Vicious_6.jpg" alt="THE VICIOUS 6" class="img-fluid mb-3">
+                <h5 style="color: white; font-weight: bold;">THE VICIOUS 6</h5>
+                <p>A notorious team of supervillains who are the main antagonistic group of Minions: The Rise of Gru. Because of their notoriety, this caused them to be on the AVL's wanted list. </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="showtimes" class="py-5" style="background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%); color: white;">
+        <div class="container text-center">
+            <h2 class="section-title mb-5" style="color: red; font-weight: bold;">CINEMA TIME</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="showtime-card">
+                        <h4>GSC Mid Valley</h4>
+                        <p>TODAY : 01:30pm, 03:45pm, 07:00pm, 10:50pm</p>
+                        <a href="#" class="btn btn-sm btn-danger">Book Now</a>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="showtime-card">
+                        <h4>TGV Pavilion</h4>
+                        <p>TODAY : 01:00pm, 0245pm, 07:50pm, 10:45pm</p>
+                        <a href="#" class="btn btn-sm btn-danger">Book Now</a>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="showtime-card">
+                        <h4>MBO Cinemas</h4>
+                        <p>TODAY : 12:00pm, 03:15pm, 07:30pm, 09:45pm</p>
+                        <a href="#" class="btn btn-sm btn-danger">Book Now</a>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="showtime-card">
+                        <h4>LFS East Mall</h4>
+                        <p>TODAY : 11:45am, 01:35pm, 03:15pm, 05:30pm</p>
+                        <a href="#" class="btn btn-sm btn-danger">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+        
+        <section id="trailer" class="py-5" style="background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%); color: white;">
+    <div class="container text-center">
+        <h2 class="section-title mb-5" style="color: red; font-weight: bold;">OFFICIAL TRAILERS</h2>
+        <div class="row justify-content-center">
+
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4">
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://www.youtube.com/embed/qQlr9-rF32A" 
+                            title="Despicable Me 4 Official Trailer 1" 
+                            allowfullscreen>
+                    </iframe>
+                </div>
+                <h5 class="mt-3" style="color: white; font-weight: bold;">Official Trailer 1</h5>
+            </div>
+
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4">
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://www.youtube.com/embed/LtNYaH61dXY" 
+                            title="Despicable Me 4 Official Trailer 2" 
+                            allowfullscreen>
+                    </iframe>
+                </div>
+                <h5 class="mt-3" style="color: white; font-weight: bold;">Official Trailer 2</h5>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+        <section id="plot" class="py-5" style="background-color: black; color: white;">
+    <div class="container text-center">
+        <h4 class="text-warning mb-4" style="font-weight: bold;">SUMMARY</h4>
+        
+        <p style="font-size: 1.1rem; max-width: 800px; margin: 0 auto;">
+            In Despicable Me 4, Gru returns for another wild adventure, this time facing off against his eccentric and vengeful former schoolmate, Maxime Le Mal. After a tense reunion at their alma mater, Maxime—now a flamboyant villain with a cockroach-themed transformation serum—sets out to exact revenge on Gru for past humiliations. 
+        </p>
+
+        <p style="font-size: 1.1rem; max-width: 800px; margin: 1rem auto 0;">
+            Gru, meanwhile, is navigating the chaos of fatherhood with his new baby, Gru Jr., who amusingly seems to dislike him. As Maxime's sinister plan unfolds, Gru is forced to relocate his family under witness protection, adding layers of domestic comedy to the action. 
+        </p>
+
+        <p style="font-size: 1.1rem; max-width: 800px; margin: 1rem auto 0;">
+            Meanwhile, The Minions, ever unpredictable, gain superpowers and form a hilariously dysfunctional superhero team, bringing slapstick mayhem to the mission. With themes of rivalry, redemption, and the absurdity of heroism, the film blends heartfelt family moments with outrageous comedy and high-energy visuals, continuing the franchise's tradition of zany fun and emotional resonance.  
+        </p>
+
+    </div>
+</section>
+
+        <section id="side-characters" class="py-5" style="background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%); color: white;">
+    <div class="container text-center">
+        <h2 class="section-title mb-5" style="color: red; font-weight: bold;">GALLERY</h2>
+        <div class="row justify-content-center">
+
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+        
+        <div class="carousel-inner rounded overflow-hidden">
+
+            <div class="carousel-item active">
+                <img src="Images/pic1.jpg" class="d-block w-100" alt="Gru and Lucy">
+            </div>
+
+            <div class="carousel-item">
+                <img src="Images/pic2.jpg" class="d-block w-100" alt="Minions in action">
+            </div>
+
+            <div class="carousel-item">
+                <img src="Images/pic3.jpg" class="d-block w-100" alt="Lucy undercover">
+            </div>
+
+            <div class="carousel-item">
+                <img src="Images/pic4.jpg" class="d-block w-100" alt="Mega Minions">
+            </div>
+
+            <div class="carousel-item">
+                <img src="Images/pic5.jpg" class="d-block w-100" alt="Minions in action">
+            </div>
+
+            <div class="carousel-item">
+                <img src="Images/pic6.jpg" class="d-block w-100" alt="Minions in action">
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+
+    </div>
+</section>
+
+        <section id="contact" class="py-5" style="background-color: #111; color: white;">
+    <div class="container text-center">
+        <h2 class="section-title text-danger mb-4">CONTACT US</h2>
+        <p class="mb-4" style="max-width: 700px; margin: 0 auto;">
+            Have questions or feedback about <strong>Despicable Me 4</strong>?  
+            Reach out to our support team or send us a message below!
+        </p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <form id="contactForm">
+                    <div class="mb-3 text-start">
+                        <label for="name" class="form-label text-warning">Name</label>
+                        <input type="text" class="form-control bg-dark text-light border-secondary" id="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="mb-3 text-start">
+                        <label for="email" class="form-label text-warning">Email</label>
+                        <input type="email" class="form-control bg-dark text-light border-secondary" id="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="mb-3 text-start">
+                        <label for="message" class="form-label text-warning">Message</label>
+                        <textarea class="form-control bg-dark text-light border-secondary" id="message" rows="4" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    
+                    <div class="consent-box">
+                        <div class="form-check">
+                            <input class="form-check-input consent-checkbox" type="checkbox" id="consentCheckbox">
+                            <label class="form-check-label consent-label" for="consentCheckbox">
+                                I consent to having my data processed and stored according to the privacy policy
+                            </label>
+                            <div class="consent-warning" id="consentWarning">
+                                Please check the consent box to send your message
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-danger px-4 mt-3">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark text-light border-danger">
+            <div class="modal-header border-0">
+                <h5 class="modal-title text-warning" id="successModalLabel">Message Sent!</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                Thank you for contacting us! We'll get back to you soon.
+            </div>
+            <div class="modal-footer border-0">
+                <button type="button" class="btn btn-danger" data-bs-dismiss="modal">OK</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <footer class="bg-dark py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 text-md-start">
+                <p class="mb-1" style="color: #f5c518;">
+                    <strong>"Available Worldwide... for World Domination."</strong>
+                </p>
+            </div>
+
+            <div class="col-md-6 text-md-end">
+                <p class="mb-1" style="color: white;">Follow us at:
+                    <a href="https://www.facebook.com/DespicableMe/" class="mx-2">
+                        <img src="Images/facebook-icon-white.png" alt="Facebook" style="height: 24px;">
+                    </a>
+                    <a href="https://www.tiktok.com/@despicableme?_r=1&_t=ZS-91JSYGgTd10" class="mx-2">
+                        <img src="Images/Tiktok_icon.jpg" alt="X" style="height: 24px;">
+                    </a>
+                    <a href="https://www.instagram.com/despicableme?igsh=enFlcDhzZDAxenJk" class="mx-2">
+                        <img src="Images/instagram-icon-white.png" alt="Instagram" style="height: 24px;">
+                    </a>
+                </p>
+                <p class="mb-0" style="color: #b0b0b0;">&copy; 2025 Fireworks Studios.Follow the Spark.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Wait for DOM to load
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById("contactForm");
+            
+            if (contactForm) {
+                contactForm.addEventListener("submit", function(event) {
+                    event.preventDefault(); // prevent page reload
+                    
+                    const consent = document.getElementById("consentCheckbox");
+                    const warning = document.getElementById("consentWarning");
+
+                    // Validate consent
+                    if (!consent.checked) {
+                        warning.style.display = "block"; // show warning
+                        return; // stop form submission
+                    } else {
+                        warning.style.display = "none"; // hide warning
+                    }
+
+                    // Show success modal
+                    const modal = new bootstrap.Modal(document.getElementById("successModal"));
+                    modal.show();
+
+                    // Reset form after sending
+                    this.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>
